@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AI Systems Architect — Voice agents, sales coaching platforms, outreach automation, and compliance systems built for production.">
+<meta name="author" content="Sandeep Surapaneni">
+<meta property="og:title" content="Sandeep — AI Systems Architect | Build. Train. Automate.">
+<meta property="og:description" content="Production-grade AI infrastructure — voice agents, sales coaching, outreach automation, and compliance systems.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/Sandeep Profile Photo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sandeep — AI Systems Architect | Build. Train. Automate.">
+<meta name="twitter:description" content="Production-grade AI infrastructure — voice agents, sales coaching, outreach automation, and compliance systems.">
+<title>Sandeep — AI Systems Architect | Build. Train. Automate.</title>
+
+<!-- ── FONTS ─────────────────────────────────────────────── -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+<!-- ── STYLES ────────────────────────────────────────────── -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- ── CAL.COM EMBED ─────────────────────────────────────── -->
+<script type="text/javascript">
+  (function (C, A, L) {
+    let p = function (a, ar) { a.q.push(ar); };
+    let d = C.document;
+    C.Cal = C.Cal || function () {
+      let cal = C.Cal; let ar = arguments;
+      if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; }
+      if (ar[0] === L) {
+        const api = function () { p(api, arguments); };
+        const namespace = ar[1]; api.q = api.q || [];
+        if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); }
+        else p(cal, ar); return;
+      } p(cal, ar);
+    };
+  })(window, "https://app.cal.com/embed/embed.js", "init");
+  Cal("init", "discovery-call-yaigc", { origin: "https://app.cal.com" });
+  Cal.ns["discovery-call-yaigc"]("ui", { "hideEventTypeDetails": false, "layout": "month_view" });
+</script>
+</head>
+
+<body>
+
+<!-- ── PRELOADER ─────────────────────────────────────────── -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-logo">S.<span>AI</span></div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  </div>
+</div>
+
+<!-- ── CURSOR ────────────────────────────────────────────── -->
+<div class="cursor"      id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ── DOT GRID BACKGROUND ───────────────────────────────── -->
+<div class="grid-bg"></div>
+
+<!-- ── FLOATING TOOL ICONS ───────────────────────────────── -->
+<div class="floating-icons" id="floatingIcons" aria-hidden="true"></div>
+
+<!-- ════════════════════════════════════════════════════════
+     NAV
+     ════════════════════════════════════════════════════════ -->
+<nav id="mainNav">
+  <a href="#" class="nav-logo">S.<span>AI</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#how-it-works">Process</a></li>
+    <li><a href="#cases">Case Studies</a></li>
+    <li><a href="#founder">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a class="nav-cta"
+       data-cal-link="sandeep-surapaneni-dwdl7j/discovery-call-yaigc"
+       data-cal-namespace="discovery-call-yaigc"
+       data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+      Book Free Audit
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav Drawer -->
+<div class="mobile-nav" id="mobileNav">
+  <ul>
+    <li><a href="#services"     class="mobile-nav-link">Services</a></li>
+    <li><a href="#how-it-works" class="mobile-nav-link">Process</a></li>
+    <li><a href="#cases"        class="mobile-nav-link">Case Studies</a></li>
+    <li><a href="#founder"      class="mobile-nav-link">About</a></li>
+    <li><a href="#contact"      class="mobile-nav-link">Contact</a></li>
+  </ul>
+  <a class="btn-primary mobile-cta"
+     data-cal-link="sandeep-surapaneni-dwdl7j/discovery-call-yaigc"
+     data-cal-namespace="discovery-call-yaigc"
+     data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+    Book Free Audit
+  </a>
+</div>
+
+<!-- ════════════════════════════════════════════════════════
+     HERO
+     ════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-tag">
+    <div class="hero-tag-dot"></div>
+    AI Systems Architect · Hyderabad, India
+  </div>
+  <h1>
+    <span class="reveal-text" style="animation-delay:0.1s">AI Systems That</span><br>
+    <span class="shimmer-text reveal-text" style="animation-delay:0.3s">Train. Convert.</span><br>
+    <span class="reveal-text line2" style="animation-delay:0.5s">Automate.</span>
+  </h1>
+  <p class="hero-sub">
+    I build production-grade AI infrastructure — voice agents, sales coaching platforms,
+    outreach automation, and compliance systems — that replace manual workflows and drive
+    measurable revenue.
+  </p>
+  <div class="hero-actions">
+    <a class="btn-primary"
+       data-cal-link="sandeep-surapaneni-dwdl7j/discovery-call-yaigc"
+       data-cal-namespace="discovery-call-yaigc"
+       data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+      Book Free Strategy Call
+    </a>
+    <a href="#cases" class="btn-ghost">See Live Projects →</a>
+  </div>
+
+  <!-- Floating Stats -->
+  <div class="hero-stats">
+    <div class="stat-item"><div class="num">5+</div><div class="label">Live AI Systems</div></div>
+    <div class="stat-item"><div class="num">4</div><div class="label">Industry Verticals</div></div>
+    <div class="stat-item"><div class="num">24/7</div><div class="label">Autonomous Ops</div></div>
+  </div>
+
+  <!-- Orbit Rings -->
+  <div class="hero-orbit">
+    <div class="orbit-ring"><div class="orbit-dot"></div></div>
+    <div class="orbit-ring"><div class="orbit-dot"></div></div>
+    <div class="orbit-ring"><div class="orbit-dot"></div></div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     MARQUEE
+     ════════════════════════════════════════════════════════ -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Retell AI Voice Agents</span>
+    <span class="marquee-item">n8n Automation</span>
+    <span class="marquee-item">Supabase Backend</span>
+    <span class="marquee-item">Twilio SMS &amp; Voice</span>
+    <span class="marquee-item">Sales Coach Platforms</span>
+    <span class="marquee-item">Voice Biometrics</span>
+    <span class="marquee-item">AI Outreach Systems</span>
+    <span class="marquee-item">Lovable Apps</span>
+    <span class="marquee-item">Compliance Automation</span>
+    <span class="marquee-item">EdTech AI Infrastructure</span>
+    <span class="marquee-item">Retell AI Voice Agents</span>
+    <span class="marquee-item">n8n Automation</span>
+    <span class="marquee-item">Supabase Backend</span>
+    <span class="marquee-item">Twilio SMS &amp; Voice</span>
+    <span class="marquee-item">Sales Coach Platforms</span>
+    <span class="marquee-item">Voice Biometrics</span>
+    <span class="marquee-item">AI Outreach Systems</span>
+    <span class="marquee-item">Lovable Apps</span>
+    <span class="marquee-item">Compliance Automation</span>
+    <span class="marquee-item">EdTech AI Infrastructure</span>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════
+     PROBLEM SECTION
+     ════════════════════════════════════════════════════════ -->
+<section class="problem-section">
+  <div class="section-inner">
+    <div class="section-tag fade-in">The Real Problem</div>
+    <h2 class="section-title fade-in">You don't have a <em>tool problem.</em><br>You have a system problem.</h2>
+    <p class="section-sub fade-in">Most growing businesses have the right software but broken processes. Here's what that looks like:</p>
+    <div class="problem-grid">
+      <div class="problem-card fade-in">
+        <div class="problem-icon">⏱</div>
+        <h3>Sales reps waste hours on manual follow-up</h3>
+        <p>Copy-pasting the same message. Leads go cold while your team is busy with admin. Revenue walks out the door silently.</p>
+      </div>
+      <div class="problem-card fade-in">
+        <div class="problem-icon">🎙</div>
+        <h3>No consistent way to train &amp; score sales calls</h3>
+        <p>Training happens once, then fades. There's no scalable, always-on system to coach reps and measure real call quality.</p>
+      </div>
+      <div class="problem-card fade-in">
+        <div class="problem-icon">📵</div>
+        <h3>Compliance verification is entirely manual</h3>
+        <p>Verifying customer identity on recorded calls takes hours of human review. One missed check creates regulatory exposure.</p>
+      </div>
+      <div class="problem-card fade-in">
+        <div class="problem-icon">🔗</div>
+        <h3>Your tools don't talk to each other</h3>
+        <p>CRM, SMS platform, voice tool, database — all siloed. Data lives in spreadsheets nobody trusts. Handoffs break constantly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     SERVICES
+     ════════════════════════════════════════════════════════ -->
+<section class="services-section" id="services">
+  <div class="section-inner">
+    <div class="section-tag fade-in">What I Build</div>
+    <h2 class="section-title fade-in">Four AI systems that <em>move revenue</em></h2>
+    <p class="section-sub fade-in">Each ships in weeks, not quarters. Each pays for itself in the first cycle. Mix and match based on where you're bleeding.</p>
+
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-num">01</div>
+        <div class="service-content">
+          <div class="problem">Problem · Reps aren't improving fast enough</div>
+          <h3>AI Sales Coaching Platform</h3>
+          <p>A voice-powered sales training environment where reps practice with AI buyers, get real-time scorecards across phases, and managers see aggregate performance — all without a single manual debrief.</p>
+          <div class="service-tags">
+            <span class="tag">Retell AI</span>
+            <span class="tag green">Supabase</span>
+            <span class="tag purple">Lovable</span>
+            <span class="tag">Custom Personas</span>
+          </div>
+        </div>
+        <div class="service-result"><div class="metric">3×</div><div class="metric-label">Faster skill ramp</div></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-num">02</div>
+        <div class="service-content">
+          <div class="problem">Problem · Customer outreach is fully manual</div>
+          <h3>AI Voice + SMS Outreach Automation</h3>
+          <p>Multi-channel campaigns triggered by service milestones — SMS sequences, AI voice calls, and dynamic agent routing — all orchestrated in n8n with Retell AI and Twilio. Zero human touch.</p>
+          <div class="service-tags">
+            <span class="tag">n8n</span>
+            <span class="tag green">Twilio</span>
+            <span class="tag">Retell AI</span>
+            <span class="tag purple">Supabase</span>
+          </div>
+        </div>
+        <div class="service-result"><div class="metric">40%</div><div class="metric-label">Reactivation rate</div></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-num">03</div>
+        <div class="service-content">
+          <div class="problem">Problem · Compliance verification takes too long</div>
+          <h3>Voice Biometric Verification System</h3>
+          <p>AI-powered speaker verification for compliance calls — voice enrollment, cosine similarity matching, diarization to isolate the right speaker, and transcript generation. Built for regulatory requirements.</p>
+          <div class="service-tags">
+            <span class="tag">Python</span>
+            <span class="tag green">AssemblyAI</span>
+            <span class="tag">Pyannote</span>
+            <span class="tag purple">Azure</span>
+          </div>
+        </div>
+        <div class="service-result"><div class="metric">90%</div><div class="metric-label">Review time saved</div></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-num">04</div>
+        <div class="service-content">
+          <div class="problem">Problem · Growth ops still depend on humans</div>
+          <h3>EdTech &amp; Business Growth Infrastructure</h3>
+          <p>Full-stack AI infrastructure for EdTech platforms — lead capture, enrollment automation, retention sequences, performance dashboards, and AI-powered student engagement that runs 24/7.</p>
+          <div class="service-tags">
+            <span class="tag">EdTech Platform</span>
+            <span class="tag green">n8n</span>
+            <span class="tag">Supabase</span>
+            <span class="tag purple">AI Agents</span>
+          </div>
+        </div>
+        <div class="service-result"><div class="metric">24/7</div><div class="metric-label">Always-on ops</div></div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a class="btn-primary fade-in"
+         data-cal-link="sandeep-surapaneni-dwdl7j/discovery-call-yaigc"
+         data-cal-namespace="discovery-call-yaigc"
+         data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+        Tell me which system you need →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     HOW IT WORKS
+     ════════════════════════════════════════════════════════ -->
+<section class="hiw-section" id="how-it-works">
+  <div class="section-inner">
+    <div class="section-tag fade-in">Our Approach</div>
+    <h2 class="section-title fade-in">From audit to deployment <em>in 4 steps</em></h2>
+    <div class="hiw-steps">
+      <div class="hiw-step fade-in">
+        <div class="step-num-inline">Step 01</div>
+        <h3>Clarity &amp; Workflow Audit</h3>
+        <p>I map your current sales, ops, and compliance workflows. We find exactly where time and revenue are leaking — manual steps, broken handoffs, missed follow-ups.</p>
+        <div class="deliverable">Deliverable · <span>Workflow map + bottleneck report</span></div>
+      </div>
+      <div class="hiw-step fade-in">
+        <div class="step-num-inline">Step 02</div>
+        <h3>System Architecture Design</h3>
+        <p>I design AI workflows tailored to how your business actually runs. Which agent type, which tools, which triggers — no templates, no bolt-ons. A real blueprint for your stack.</p>
+        <div class="deliverable">Deliverable · <span>Custom AI system blueprint</span></div>
+      </div>
+      <div class="hiw-step fade-in">
+        <div class="step-num-inline">Step 03</div>
+        <h3>Build, Integrate &amp; Deploy</h3>
+        <p>I connect your CRM, voice platform, SMS, and database into one orchestrated system. Retell AI, n8n, Supabase, Twilio — all wired together, live in your environment.</p>
+        <div class="deliverable">Deliverable · <span>Live integrated AI infrastructure</span></div>
+      </div>
+      <div class="hiw-step fade-in">
+        <div class="step-num-inline">Step 04</div>
+        <h3>Tune, Monitor &amp; Scale</h3>
+        <p>Once live, I tune performance, expand coverage, and add intelligence as your business grows. You get dashboards, alerts, and a system that gets smarter over time.</p>
+        <div class="deliverable">Deliverable · <span>Continuous improvement + ROI tracking</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     CASE STUDIES
+     ════════════════════════════════════════════════════════ -->
+<section class="cases-section" id="cases">
+  <div class="section-inner">
+    <div class="section-tag fade-in">Proof</div>
+    <h2 class="section-title fade-in">Real systems. <em>Real results.</em></h2>
+    <p class="section-sub fade-in">Every project below shipped to production. Every metric is real.</p>
+    <div class="cases-grid">
+
+      <div class="case-card blue fade-in">
+        <div class="case-industry">Sales Enablement · Voice AI</div>
+        <h3>AI Sales Coach Platform</h3>
+        <div class="case-client">Voice-powered rep training &amp; scoring system</div>
+        <div class="case-desc">A full sales coaching platform where reps practice live calls with AI buyers across industries — pest control, home security, solar, fiber. Scorecard system evaluates each call phase in real time. Manager dashboard surfaces team-wide trends without a single manual debrief.</div>
+        <div class="case-results">
+          <div class="case-result-item">Real-time phase scoring — opening, discovery, objections, close — auto-generated post-call</div>
+          <div class="case-result-item">Industry-specific AI buyer personas built with authentic psychology, not generic scripts</div>
+          <div class="case-result-item">Multi-tenant auth architecture with rep and manager role separation</div>
+        </div>
+        <div class="case-stack">
+          <span class="tag">Retell AI</span><span class="tag green">Supabase</span>
+          <span class="tag purple">Lovable</span><span class="tag">React</span>
+        </div>
+      </div>
+
+      <div class="case-card green fade-in">
+        <div class="case-industry">Telecom · Customer Outreach</div>
+        <h3>AI Voice + SMS Milestone Campaign Engine</h3>
+        <div class="case-client">Multi-channel automated outreach system</div>
+        <div class="case-desc">End-to-end outreach automation triggered by customer service milestones — SMS sequences, AI voice calls, and dynamic agent routing by campaign type — all orchestrated in n8n with zero manual intervention. Full opt-out compliance built in.</div>
+        <div class="case-results">
+          <div class="case-result-item">3-workflow n8n architecture: Trigger → SMS → Response Handler</div>
+          <div class="case-result-item">Dynamic AI voice agent selection per campaign type with zero manual touch</div>
+          <div class="case-result-item">STOP/opt-out compliance with Twilio SMS and full audit trail in Supabase</div>
+        </div>
+        <div class="case-stack">
+          <span class="tag">n8n</span><span class="tag green">Twilio</span>
+          <span class="tag">Retell AI</span><span class="tag purple">Supabase</span>
+        </div>
+      </div>
+
+      <div class="case-card purple fade-in">
+        <div class="case-industry">Fintech / Solar · Compliance</div>
+        <h3>Voice Biometric Verification System</h3>
+        <div class="case-client">AI-powered compliance call verification</div>
+        <div class="case-desc">A Python-based voice biometric system for high-stakes compliance calls — enrolling customer voiceprints, using speaker diarization to isolate the right voice, cosine similarity for biometric matching, and AI transcription via cloud storage. Built to meet regulatory verification standards.</div>
+        <div class="case-results">
+          <div class="case-result-item">Customer-only audio isolation to eliminate agent voice contamination in verification</div>
+          <div class="case-result-item">Cosine similarity thresholding for reliable biometric match / no-match decisions</div>
+          <div class="case-result-item">Production-stable on Windows + Python 3.11 with ML dependency conflict resolution</div>
+        </div>
+        <div class="case-stack">
+          <span class="tag">Python</span><span class="tag green">AssemblyAI</span>
+          <span class="tag">Pyannote</span><span class="tag purple">Azure Blob</span>
+        </div>
+      </div>
+
+      <div class="case-card red fade-in">
+        <div class="case-industry">EdTech · Growth Infrastructure</div>
+        <h3>Vital Flow AI — EdTech Growth Platform</h3>
+        <div class="case-client">AI-powered EdTech growth infrastructure</div>
+        <div class="case-desc">Full-stack EdTech growth platform with AI voice integration, lead capture automation, enrollment flows, and student engagement systems — designed to help educational businesses scale revenue without scaling headcount.</div>
+        <div class="case-results">
+          <div class="case-result-item">AI voice widget embedded for instant student-to-agent voice interaction</div>
+          <div class="case-result-item">Supabase Edge Function user lifecycle management including full account deletion flows</div>
+          <div class="case-result-item">24/7 automated enrollment and retention campaign infrastructure</div>
+        </div>
+        <div class="case-stack">
+          <span class="tag">Retell AI</span><span class="tag green">Supabase</span>
+          <span class="tag purple">Lovable</span><span class="tag">n8n</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     TESTIMONIALS
+     ════════════════════════════════════════════════════════ -->
+<section class="testimonials-section" id="testimonials">
+  <div class="section-inner">
+    <div class="section-tag fade-in">Client Feedback</div>
+    <h2 class="section-title fade-in">What clients say <em>after we ship</em></h2>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Sandeep built our entire sales coaching platform from scratch in under 3 weeks. Reps are practicing on their own now — no babysitting. The scorecards alone replaced two hours of manager review per day.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">R</div>
+          <div>
+            <div class="testimonial-name">Rahul M.</div>
+            <div class="testimonial-role">Sales Director · Fiber ISP</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">The outreach automation Sandeep built runs 24/7 and we haven't touched it in two months. 40% reactivation on dormant customers we'd written off. I didn't believe that was possible until I saw the numbers.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Aisha K.</div>
+            <div class="testimonial-role">Operations Lead · Telecom</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Compliance used to take 3 hours of manual call review per day. After the biometric system went live, that dropped to about 15 minutes of exceptions only. The ROI was clear in the first week.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">D</div>
+          <div>
+            <div class="testimonial-name">David T.</div>
+            <div class="testimonial-role">Compliance Manager · Solar Finance</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     LIVE DEMO TERMINAL
+     ════════════════════════════════════════════════════════ -->
+<section class="demo-section" id="demo">
+  <div class="section-inner">
+    <div class="section-tag fade-in">Live Demo</div>
+    <h2 class="section-title fade-in">See an AI system <em>in action</em></h2>
+    <p class="section-sub fade-in">This shows the same type of architecture I deploy to clients — an AI agent that qualifies, responds, and routes in real time.</p>
+
+    <div class="demo-terminal fade-in" id="demoTerminal">
+      <div class="terminal-header">
+        <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+        <div class="terminal-title">AI Sales Coach · Live Demo Agent · Retell AI Infrastructure</div>
+      </div>
+      <div class="terminal-body">
+        <div class="demo-agent">
+          <div class="agent-header">
+            <div class="agent-dot"></div>
+            <div>
+              <div class="agent-name">SCOUT — AI Sales Coach</div>
+              <div class="agent-status">
+                <span style="display:inline-flex;gap:2px;align-items:flex-end;height:14px;margin-right:6px;vertical-align:middle">
+                  <span class="retell-bar" style="animation-delay:0s"></span>
+                  <span class="retell-bar" style="animation-delay:0.2s"></span>
+                  <span class="retell-bar" style="animation-delay:0.4s"></span>
+                  <span class="retell-bar" style="animation-delay:0.1s"></span>
+                  <span class="retell-bar" style="animation-delay:0.3s"></span>
+                </span>
+                ONLINE · Powered by Retell AI
+              </div>
+            </div>
+          </div>
+          <div class="chat-messages" id="chatMessages"></div>
+        </div>
+        <div class="demo-metrics">
+          <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;font-weight:600;">Live Call Scorecard</div>
+          <div class="metric-row"><label>Opening &amp; Rapport <span>82%</span></label><div class="progress-bar"><div class="progress-fill" style="--target-width:82%"></div></div></div>
+          <div class="metric-row"><label>Discovery Questions <span>76%</span></label><div class="progress-bar"><div class="progress-fill" style="--target-width:76%;animation-delay:0.3s"></div></div></div>
+          <div class="metric-row"><label>Objection Handling <span>65%</span></label><div class="progress-bar"><div class="progress-fill" style="--target-width:65%;animation-delay:0.6s"></div></div></div>
+          <div class="metric-row"><label>Value Articulation <span>88%</span></label><div class="progress-bar"><div class="progress-fill" style="--target-width:88%;animation-delay:0.9s"></div></div></div>
+          <div class="metric-row"><label>Close Attempt <span>71%</span></label><div class="progress-bar"><div class="progress-fill" style="--target-width:71%;animation-delay:1.2s"></div></div></div>
+          <div class="score-box">
+            <div class="score-label">Overall Score</div>
+            <div class="score-value">76.4%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:32px;">
+      <a class="btn-ghost"
+         data-cal-link="sandeep-surapaneni-dwdl7j/discovery-call-yaigc"
+         data-cal-namespace="discovery-call-yaigc"
+         data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+        Want this for your team? Let's talk →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- floating tool icons injected by JS -->
+
+<!-- ════════════════════════════════════════════════════════
+     FOUNDER
+     ════════════════════════════════════════════════════════ -->
+<section class="founder-section" id="founder">
+  <div class="section-inner">
+    <div class="section-tag fade-in">Founder</div>
+    <div class="founder-grid">
+      <div class="fade-in">
+        <div class="founder-img-wrap">
+          <img src="assets/images/Sandeep Profile Photo.png"
+               alt="Sandeep Surapaneni — AI Systems Architect"
+               style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="founder-placeholder" style="display:none;">S</div>
+          <div class="founder-badge">
+            <div class="badge-num">5+</div>
+            <div class="badge-label">AI Systems Live</div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="founder-name">Sandeep</div>
+        <div class="founder-title">AI Systems Architect · Builder · Hyderabad</div>
+        <div class="founder-bio">
+          I don't just automate — I build systems that replace entire layers of manual work. From voice biometrics for compliance to AI sales coaches that train reps 24/7, every system I ship is designed for real-world production, not demos.<br><br>
+          My background spans sales coaching platforms, voice AI, outreach automation, and EdTech infrastructure — always using the same tight stack: Retell AI, n8n, Supabase, Twilio, and Python.
+        </div>
+        <div class="founder-skills">
+          <div class="skill-item">AI Voice Agent Systems</div>
+          <div class="skill-item">Sales Training Platforms</div>
+          <div class="skill-item">n8n Workflow Automation</div>
+          <div class="skill-item">Voice Biometrics (ML)</div>
+          <div class="skill-item">Supabase Backend Architecture</div>
+          <div class="skill-item">Twilio SMS &amp; Voice</div>
+          <div class="skill-item">EdTech Growth Systems</div>
+          <div class="skill-item">Compliance Automation</div>
+        </div>
+        <div class="founder-numbers">
+          <div class="fn-item"><div class="fn-num">5+</div><div class="fn-label">Production Systems</div></div>
+          <div class="fn-item"><div class="fn-num">4</div><div class="fn-label">Industries Served</div></div>
+          <div class="fn-item"><div class="fn-num">0</div><div class="fn-label">Fluff Delivered</div></div>
+        </div>
+        <div style="margin-top:32px;">
+          <a class="btn-primary"
+             data-cal-link="sandeep-surapaneni-dwdl7j/discovery-call-yaigc"
+             data-cal-namespace="discovery-call-yaigc"
+             data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+            Book a Strategy Call
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     FREE AUDIT CTA
+     ════════════════════════════════════════════════════════ -->
+<section class="audit-section" id="audit">
+  <div class="section-inner">
+    <div class="audit-wrap fade-in">
+      <div class="audit-inner">
+        <div>
+          <div class="section-tag">Limited Slots / Month</div>
+          <div class="audit-title">Free AI Automation Audit</div>
+          <p style="font-size:14px;color:var(--muted2);line-height:1.8;margin-bottom:8px;">
+            A working session — not a sales call. I'll map your workflows, find the bottlenecks bleeding revenue, and hand you a blueprint you can act on. Worth ₹20,000. Free for qualifying businesses.
+          </p>
+          <ul class="audit-perks">
+            <li class="audit-perk">30-min working session — real analysis, not a pitch</li>
+            <li class="audit-perk">Audit of your sales, ops, or compliance workflows</li>
+            <li class="audit-perk">Top 3 revenue-leaking bottlenecks identified</li>
+            <li class="audit-perk">Custom AI automation blueprint for your stack</li>
+            <li class="audit-perk">ROI projection — payback timeline in writing</li>
+            <li class="audit-perk">No obligation. Keep the blueprint either way.</li>
+          </ul>
+        </div>
+        <form class="audit-form" id="auditForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label>Your Name *</label>
+              <input type="text" name="name" placeholder="Type your name" required>
+              <span class="field-error">Please enter your name</span>
+            </div>
+            <div class="form-field">
+              <label>Contact Number *</label>
+              <input type="tel" name="mobile" placeholder="Type your contact number" required>
+              <span class="field-error">Please enter your number</span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label>Email ID *</label>
+            <input type="email" name="email" placeholder="Type your email ID" required>
+            <span class="field-error">Please enter a valid email</span>
+          </div>
+          <div class="form-field">
+            <label>Describe Your Challenge *</label>
+            <textarea name="message" placeholder="What's breaking in your business right now? What do you want to automate?" required></textarea>
+            <span class="field-error">Please describe your challenge</span>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;text-align:center;">Request a Callback →</button>
+          <p style="font-size:11px;color:var(--muted);text-align:center;margin-top:10px;">We'll reach out within 24 hours · No obligation</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     CONTACT
+     ════════════════════════════════════════════════════════ -->
+<section class="contact-section" id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-info fade-in">
+        <div class="section-tag">Ready When You Are</div>
+        <h2>Let's Build<br><span class="shimmer-text">Something Real.</span></h2>
+        <p>No demos. No slide decks. A real conversation about your business and what we can automate for you.</p>
+        <div class="contact-details">
+          <div class="contact-item"><div class="contact-item-label">Email</div><div class="contact-item-value"><a href="mailto:surapaneni.sandeep7@gmail.com" style="color:var(--text);text-decoration:none;">surapaneni.sandeep7@gmail.com</a></div></div>
+          <div class="contact-item"><div class="contact-item-label">Response</div><div class="contact-item-value">Within 24 hours</div></div>
+          <div class="contact-item"><div class="contact-item-label">Available</div><div class="contact-item-value">Mon–Sat · 10 AM – 8 PM IST</div></div>
+          <div class="contact-item"><div class="contact-item-label">Based in</div><div class="contact-item-value">Hyderabad, Telangana 🇮🇳<br><span style="color:var(--muted);font-size:12px;">Serving clients globally</span></div></div>
+          <div class="contact-item"><div class="contact-item-label">LinkedIn</div><div class="contact-item-value"><a href="https://www.linkedin.com/in/sandeep-surapaneni/" target="_blank" rel="noopener" style="color:var(--accent-light);text-decoration:none;">Connect on LinkedIn →</a></div></div>
+        </div>
+        <div class="badge-strip">
+          <span class="badge">DPDP Compliant</span>
+          <span class="badge">NDA Available</span>
+          <span class="badge">99.9% Uptime</span>
+          <span class="badge">Production Systems Only</span>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="contact-form-box">
+          <h3>Request a Callback</h3>
+          <p>Fill in your details and I'll reach out within 24 hours.</p>
+          <form id="contactForm" novalidate>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div class="form-field">
+                <label>Your Name *</label>
+                <input type="text" name="name" placeholder="Type your name" required>
+                <span class="field-error">Please enter your name</span>
+              </div>
+              <div class="form-field">
+                <label>Contact Number *</label>
+                <input type="tel" name="mobile" placeholder="Type your contact number" required>
+                <span class="field-error">Please enter your number</span>
+              </div>
+              <div class="form-field">
+                <label>Email ID *</label>
+                <input type="email" name="email" placeholder="Type your email ID" required>
+                <span class="field-error">Please enter a valid email</span>
+              </div>
+              <div class="form-field">
+                <label>Describe Your Challenge *</label>
+                <textarea name="message" placeholder="What's breaking in your business right now? What do you want to automate?" required></textarea>
+                <span class="field-error">Please describe your challenge</span>
+              </div>
+              <button type="submit" class="btn-primary" style="width:100%;text-align:center;">Request a Callback →</button>
+              <p style="font-size:11px;color:var(--muted);text-align:center;">We'll reach out within 24 hours · No obligation</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="nav-logo">S.<span style="color:var(--accent-light)">AI</span></div>
+      <p>AI systems architect building production-grade voice agents, sales coaching platforms, and outreach automation — from Hyderabad, for the world.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">AI Sales Coaching</a></li>
+        <li><a href="#services">Voice + SMS Outreach</a></li>
+        <li><a href="#services">Biometric Compliance</a></li>
+        <li><a href="#services">EdTech Infrastructure</a></li>
+        <li><a href="#services">Custom AI Workflows</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Work</h4>
+      <ul>
+        <li><a href="#cases">AI Sales Coach Platform</a></li>
+        <li><a href="#cases">Voice + SMS Campaign Engine</a></li>
+        <li><a href="#cases">Voice Biometric System</a></li>
+        <li><a href="https://vitalflowai.xyz" target="_blank" rel="noopener">Vital Flow AI ↗</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#founder">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#audit">Free Audit</a></li>
+        <li><a href="https://www.linkedin.com/in/sandeep-surapaneni/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="#contact">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Sandeep · AI Systems Architect · Hyderabad, India</p>
+    <p>Built with Retell AI · n8n · Supabase · Lovable · Python · ❤️</p>
+  </div>
+</footer>
+
+<!-- ── FLOATING ACTION BUTTON ─────────────────────────────── -->
+<a class="fab"
+   data-cal-link="sandeep-surapaneni-dwdl7j/discovery-call-yaigc"
+   data-cal-namespace="discovery-call-yaigc"
+   data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+  Book Free Audit
+</a>
+
+<!-- ── SCRIPTS ────────────────────────────────────────────── -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
